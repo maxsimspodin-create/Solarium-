@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SOLARIUM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__wrapper">
+        <span class="header__logo">SOLARIUM</span>
+        <nav class="header__nav">
+          <ul class="nav-menu">
+            <li class="nav-menu__item"><a class="nav-menu__link" href="#hero">TRENDS</a></li>
+            <li class="nav-menu__item"><a class="nav-menu__link" href="#about">ARCHIVE</a></li>
+            <li class="nav-menu__item"><a class="nav-menu__link" href="#gallery">DROPS</a></li>
+            <li class="nav-menu__item"><a class="nav-menu__link" href="#form">COMMUNITY</a></li>
+          </ul>
+        </nav>
+        <button class="header__action-btn">JOIN THE CLUB</button>
+      </div>
+    </header>
+    <main class="main-content">
+      <section id="hero" class="hero">
+        <div class="container hero__layout">
+          <div class="hero__content">
+            <span class="hero__badge">The Y2K Renaissance</span>
+            <h1 class="hero__title">Y2K Era & <span class="hero__title--accent">Streetwear</span></h1>
+            <p class="hero__text">
+              Your Style — Your Rules. Curating the sun- drenched aesthetics of
+              the millennium for the modern concrete jungle.
+            </p>
+            <div class="hero__controls">
+              <button class="hero__btn hero__btn--primary">
+                explore Archive <img src="./assets/icons/arrow.svg" alt="" class="hero__btn-icon" />
+              </button>
+              <button
+                onclick="() => handleOpenModal()"
+                id="openmodalbtn"
+                class="hero__btn hero__btn--secondary"
+              >
+                View Drops
+              </button>
+            </div>
+          </div>
+          <div class="hero__visuals">
+            <img
+              src="./assets/images/hero_1.png"
+              alt=""
+              class="hero__main-img"
+            />
+            <img src="./assets/images/hero_2.png" alt="" class="hero__sub-img" />
+          </div>
+        </div>
+      </section>
+      <section id="about" class="about">
+        <div class="container about__layout">
+          <div class="about__info">
+            <h2 class="about__heading">What is Y2K and why is it a hit again?</h2>
+            <p class="about__description">
+              Fashion is cyclical, and today Gen Z is setting the new rules. We
+              mix vintage vibes with modern aesthetics. The main rule of modern
+              streetwear is
+              <span class="about__highlight">absolute freedom of</span>
+              <span class="about__highlight--bold">self-expression.</span>
+            </p>
+            <p class="about__testimonial">
+              "Clothing is the easiest way to tell a story about yourself
+              without saying a single word."
+            </p>
+            <span class="about__tag about__tag--layering">Layering in everything</span>
+            <span class="about__tag about__tag--oversized">Oversized fit</span>
+            <span class="about__tag about__tag--colors">Bright and acid color accents</span>
+          </div>
+          <div class="about__media">
+            <img src="./assets/images/about.img.png" alt="" class="about__image" />
+          </div>
+        </div>
+      </section>
+      <section id="gallery" class="gallery">
+        <div class="container gallery__layout">
+          <div class="gallery__header">
+            <h2 class="gallery__main-title">Trend Gallery</h2>
+            <p class="gallery__subtitle">
+              The essential artifacts of modern urban expression. Curated for
+              the bold.
+            </p>
+          </div>
+          <div class="gallery__navigation">
+            <a class="gallery__all-link" href="#">View All Trends</a>
+            <img class="gallery__nav-icon" src="./assets/icons/arrow.svg" alt="" />
+          </div>
+
+          <ul class="gallery__grid">
+            <li class="gallery__item">
+              <img class="gallery__item-img" src="./assets/images/Cargo Pants.png" alt="" />
+              <div class="gallery__overlay">
+                <span class="gallery__item-category">1 / Archive</span>
+                <div class="gallery__item-info">
+                  <span class="gallery__item-label">essential</span>
+                  <h3 class="gallery__item-name">Cargo Pants</h3>
+                </div>
+              </div>
+            </li>
+            <li class="gallery__item">
+              <img
+                class="gallery__item-img"
+                src="./assets/images/products_2.png"
+                alt=""
+              />
+              <div class="gallery__overlay">
+                <span class="gallery__item-category">1/ Archive</span>
+                <div class="gallery__item-info">
+                  <span class="gallery__item-label">essential</span>
+                  <h3 class="gallery__item-name">Chunky Sneakers</h3>
+                </div>
+              </div>
+            </li>
+            <li class="gallery__item">
+              <img class="gallery__item-img" src="./assets/images/products_3.png" alt="" />
+              <div class="gallery__overlay">
+                <span class="gallery__item-category">1/ Archive</span>
+                <div class="gallery__item-info">
+                  <span class="gallery__item-label">essential</span>
+                  <h3 class="gallery__item-name">Hoodies</h3>
+                </div>
+              </div>
+            </li>
+            <li class="gallery__item">
+              <img
+                class="gallery__item-img"
+                src="./assets/images/products_4.png"
+                alt=""
+              />
+              <div class="gallery__overlay">
+                <span class="gallery__item-category">1/ Archive</span>
+                <div class="gallery__item-info">
+                  <span class="gallery__item-label">essential</span>
+                  <h3 class="gallery__item-name">Tech Accessories</h3>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+<section id="leaderstats" class="stats">
+  <div class="container">
+          <div class="stats__header">
+            <h2 class="stats__title">Evolution of Style</h2>
+            <p class="stats__description">
+              How the urban landscape transformed from the analog 90s to the
+              digital future.
+            </p>
+          </div>
+
+          <table class="stats-table">
+            <thead class="stats-table__head">
+              <tr>
+                <th class="stats-table__cell">Era</th>
+                <th class="stats-table__cell">Key Silhouette</th>
+                <th class="stats-table__cell">Vibe</th>
+                <th class="stats-table__cell">Solarium Status</th>
+              </tr>
+            </thead>
+            <tbody class="stats-table__body">
+              <tr class="stats-table__row">
+                <th class="stats-table__cell stats-table__cell--header">Late 90s</th>
+                <td class="stats-table__cell">Wide-leg cargo & utility vests</td>
+                <td class="stats-table__cell">Industrial minimalism</td>
+                <td class="stats-table__cell">
+                  <span class="stats-status stats-status--archived">Archived</span>
+                </td>
+              </tr>
+              <tr class="stats-table__row stats-table__row--highlight">
+                <th class="stats-table__cell stats-table__cell--header">Y2K Era</th>
+                <td class="stats-table__cell">Metallic fabrics & chunky tech</td>
+                <td class="stats-table__cell">Cyber-optimism</td>
+                <td class="stats-table__cell">
+                  <span class="stats-status stats-status--trending">Trending Now</span>
+                </td>
+              </tr>
+              <tr class="stats-table__row">
+                <th class="stats-table__cell stats-table__cell--header">Late 2010s</th>
+                <td class="stats-table__cell">Slim technical joggers</td>
+                <td class="stats-table__cell">Athleisure dominance</td>
+                <td class="stats-table__cell">
+                  <span class="stats-status stats-status--vaulted">Vaulted</span>
+                </td>
+              </tr>
+              <tr class="stats-table__row">
+                <th class="stats-table__cell stats-table__cell--header">2024+</th>
+                <td class="stats-table__cell">Extreme baggy & organic textures</td>
+                <td class="stats-table__cell">Neo-solarium warmth</td>
+                <td class="stats-table__cell">
+                  <span class="stats-status stats-status--emerging">Emerging</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section id="form" class="subscribe">
+        <div class="container subscribe__layout">
+          <div class="subscribe__card">
+            <div class="subscribe__content">
+              <div class="subscribe__info">
+                <h2 class="subscribe__title">Join the Movement</h2>
+                <p class="subscribe__text">
+                  Sign up to receive early access to archive drops, community
+                  lookbooks, and sun-drenched style guides.
+                </p>
+                <div class="subscribe__social-proof">
+                  <ul class="member-list">
+                    <li class="member-list__item">
+                      <img src="./assets/images/member_1.jpg" alt="" class="member-list__avatar" />
+                    </li>
+                    <li class="member-list__item">
+                      <img src="./assets/images/member_2.jpg" alt="" class="member-list__avatar" />
+                    </li>
+                    <li class="member-list__item">
+                      <img src="./assets/images/member_3.jpg" alt="" class="member-list__avatar" />
+                    </li>
+                  </ul>
+                  <p class="member-count">+2,400 members</p>
+                </div>
+              </div>
+              <form class="subscribe__form">
+                <div class="subscribe__field">
+                  <label class="subscribe__label" for="name">Full Name</label>
+                  <input class="subscribe__input" type="text" id="name" placeholder="Alex Rivera" />
+                </div>
+                <div class="subscribe__field">
+                  <label class="subscribe__label" for="Email">Email Address</label>
+                  <input class="subscribe__input" type="email" id="Email" placeholder="Alex@solarium.com" />
+                </div>
+                <button class="subscribe__submit-btn" type="submit">
+                  Authenticate Profile
+                </button>
+                <p class="subscribe__disclaimer">
+                  By joining you agree to our Curator terms and lifestyle
+                  guidelines
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__wrapper">
+        <span class="footer__logo">SOLARIUM</span>
+        <nav class="footer__nav">
+          <ul class="footer__links">
+            <li class="footer__item"><a href="#" class="footer__link">Instagram</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Twitter</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">TikTok</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Discord</a></li>
+          </ul>
+        </nav>
+        <p class="footer__copyright">© 2024 SOLARIUM ARCHIVE. CURATED IN LIGHT.</p>
+      </div>
+    </footer>
+    <div id="modaloverlay" class="modal-overlay">
+      <div id="modal" class="modal-window">
+        <button class="modal-window__close-btn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-x-icon"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+        <div class="modal-window__preview">
+          <img
+            class="modal-window__img"
+            src="./assets/images/cda902dfff7b7614ad216aa0bfed2b634bc066ac.jpg"
+            alt=""
+            width="224"
+            height="224"
+          />
+          <span class="modal-window__badge">Limited</span>
+        </div>
+        <span class="modal-window__title">Secret Drop!</span>
+        <p class="modal-window__description">
+          You've unlocked a sun-drenched exclusive reward for the new season
+        </p>
+        <div class="discount-block">
+          <div class="discount-block__content">
+            <span class="discount-block__value">-15%</span>
+            <span class="discount-block__label">OFF YOUR NEXT ORDER</span>
+          </div>
+        </div>
+        <div class="promo-code">
+          <span class="promo-code__icon">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="16"
+              viewBox="0 0 20 16"
+              fill="none"
+            >
+              <path
+                d="M10 13C10.2833 13 10.5208 12.9042 10.7125 12.7125C10.9042 12.5208 11 12.2833 11 12C11 11.7167 10.9042 11.4792 10.7125 11.2875C10.5208 11.0958 10.2833 11 10 11C9.71667 11 9.47917 11.0958 9.2875 11.2875C9.09583 11.4792 9 11.7167 9 12C9 12.2833 9.09583 12.5208 9.2875 12.7125C9.47917 12.9042 9.71667 13 10 13ZM10 9C10.2833 9 10.5208 8.90417 10.7125 8.7125C10.9042 8.52083 11 8.28333 11 8C11 7.71667 10.9042 7.47917 10.7125 7.2875C10.5208 7.09583 10.2833 7 10 7C9.71667 7 9.47917 7.09583 9.2875 7.2875C9.09583 7.47917 9 7.71667 9 8C9 8.28333 9.09583 8.52083 9.2875 8.7125C9.47917 8.90417 9.71667 9 10 9ZM10 5C10.2833 5 10.5208 4.90417 10.7125 4.7125C10.9042 4.52083 11 4.28333 11 4C11 3.71667 10.9042 3.47917 10.7125 3.2875C10.5208 3.09583 10.2833 3 10 3C9.71667 3 9.47917 3.09583 9.2875 3.2875C9.09583 3.47917 9 3.71667 9 4C9 4.28333 9.09583 4.52083 9.2875 4.7125C9.47917 4.90417 9.71667 5 10 5ZM18 16H2C1.45 16 0.979167 15.8042 0.5875 15.4125C0.195833 15.0208 0 14.55 0 14V10C0.55 10 1.02083 9.80417 1.4125 9.4125C1.80417 9.02083 2 8.55 2 8C2 7.45 1.80417 6.97917 1.4125 6.5875C1.02083 6.19583 0.55 6 0 6V2C0 1.45 0.195833 0.979167 0.5875 0.5875C0.979167 0.195833 1.45 0 2 0H18C18.55 0 19.0208 0.195833 19.4125 0.5875C19.8042 0.979167 20 1.45 20 2V6C19.45 6 18.9792 6.19583 18.5875 6.5875C18.1958 6.97917 18 7.45 18 8C18 8.55 18.1958 9.02083 18.5875 9.4125C18.9792 9.80417 19.45 10 20 10V14C20 14.55 19.8042 15.0208 19.4125 15.4125C19.0208 15.8042 18.55 16 18 16Z"
+                fill="#8D4A00"
+              />
+            </svg>
+          </span>
+          <span class="promo-code__text">GOITEENS_STYLE</span>
+        </div>
+        <button class="modal-window__copy-btn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-copy-icon"
+          >
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+          </svg>
+          Copy Code
+        </button>
+        <span class="modal-window__footer-text">Valid for the next 24 hours only</span>
+      </div>
+    </div>
+    <script src="./js/Settings.js" type="module"></script>
+  </body>
+</html>
